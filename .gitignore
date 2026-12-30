@@ -25,3 +25,5 @@ l14_threads.sqlite*
 l14_snapshots.sqlite*
 # Lesson 14 time travel database
 l14_time_travel.sqlite*
+# Lesson 14 conversation forking
+l14_forking.sqlite*
