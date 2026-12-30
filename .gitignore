@@ -9,3 +9,5 @@ agent_checkpoints.sqlite
 agent_checkpoints.sqlite-*
 stateful_agent.sqlite
 stateful_agent.sqlite-*
+advanced_checkpoints.sqlite
+advanced_checkpoints.sqlite-*
