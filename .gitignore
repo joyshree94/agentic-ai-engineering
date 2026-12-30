@@ -13,3 +13,5 @@ advanced_checkpoints.sqlite
 advanced_checkpoints.sqlite-*
 human_review.sqlite
 human_review.sqlite-*
+tutor_memory.sqlite
+tutor_memory.sqlite-*
