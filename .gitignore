@@ -21,3 +21,5 @@ study_assistant.sqlite-*
 l14_agent_memory.sqlite*
 # Lesson 14 persistent conversation threads
 l14_threads.sqlite*
+# Lesson 14 checkpoint snapshots
+l14_snapshots.sqlite*
