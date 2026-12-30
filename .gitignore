@@ -7,3 +7,5 @@ tool_inventory.db
 langgraph-checkpoint-sqlite
 agent_checkpoints.sqlite
 agent_checkpoints.sqlite-*
+stateful_agent.sqlite
+stateful_agent.sqlite-*
