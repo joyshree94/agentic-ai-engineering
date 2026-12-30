@@ -19,3 +19,5 @@ study_assistant.sqlite
 study_assistant.sqlite-*
 # Lesson 14 persistent conversation database
 l14_agent_memory.sqlite*
+# Lesson 14 persistent conversation threads
+l14_threads.sqlite*
