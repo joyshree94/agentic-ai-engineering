@@ -17,3 +17,5 @@ tutor_memory.sqlite
 tutor_memory.sqlite-*
 study_assistant.sqlite
 study_assistant.sqlite-*
+# Lesson 14 persistent conversation database
+l14_agent_memory.sqlite*
