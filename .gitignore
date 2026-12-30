@@ -11,3 +11,5 @@ stateful_agent.sqlite
 stateful_agent.sqlite-*
 advanced_checkpoints.sqlite
 advanced_checkpoints.sqlite-*
+human_review.sqlite
+human_review.sqlite-*
