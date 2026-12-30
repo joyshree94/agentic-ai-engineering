@@ -15,3 +15,5 @@ human_review.sqlite
 human_review.sqlite-*
 tutor_memory.sqlite
 tutor_memory.sqlite-*
+study_assistant.sqlite
+study_assistant.sqlite-*
