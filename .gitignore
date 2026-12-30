@@ -23,3 +23,5 @@ l14_agent_memory.sqlite*
 l14_threads.sqlite*
 # Lesson 14 checkpoint snapshots
 l14_snapshots.sqlite*
+# Lesson 14 time travel database
+l14_time_travel.sqlite*
