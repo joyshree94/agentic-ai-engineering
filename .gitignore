@@ -27,3 +27,5 @@ l14_snapshots.sqlite*
 l14_time_travel.sqlite*
 # Lesson 14 conversation forking
 l14_forking.sqlite*
+# Lesson 14 personalized agent memory
+l14_personalized.sqlite*
