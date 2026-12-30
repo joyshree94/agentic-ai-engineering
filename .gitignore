@@ -3,3 +3,4 @@
 __pycache__/
 inventory.db
 action_inventory.db
+tool_inventory.db
