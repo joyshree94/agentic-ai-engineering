@@ -29,3 +29,5 @@ l14_time_travel.sqlite*
 l14_forking.sqlite*
 # Lesson 14 personalized agent memory
 l14_personalized.sqlite*
+# Lesson 14 persistent memory management
+l14_memory_management.sqlite*
